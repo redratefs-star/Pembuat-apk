@@ -7,7 +7,7 @@ android {
     namespace = "com.contoh.app"
     compileSdk = 34
     defaultConfig {
-        applicationId = "com.contoh.app"
+        applicationId = "com.contoh.pembuat"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
